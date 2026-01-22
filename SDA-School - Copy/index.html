@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDA School Coimbatore</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo-box">
+    <img src="image/logosda.png" alt="SDA School Logo">
+    <span>SDA Matriculation Higher Secondary School</span>
+  </div>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="mobileMenu">
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#">Admissions</a>
+    <a href="#contact">Contact us</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Seventh Day Adventist<br>Matriculation Higher Secondary School</h1>
+    <p>Since 1975, shaping young minds in a dynamic co-educational learning environment.</p>
+     <a href="#contact" class="cta-btn">Contact Us</a>
+  </div>
+</section>
+
+<section class="motto-aim" id="about">
+
+  <h2 class="section-title">Motto & Aim</h2>
+
+  <div class="motto-aim-grid">
+
+    <!-- MOTTO -->
+    <div class="motto-box animate-left">
+      <h3 class="motto-title">Motto 👁️</h3>
+      <p>
+       “The Love of Christ Constraineth Us” is the foundation of our faith and values.
+The love of Christ guides our thoughts, words, and actions every day.
+It teaches us to live with purity, discipline, and kindness.
+We are inspired to serve others selflessly and compassionately.
+Christ’s love encourages obedience to God and respect for all.
+We strive to reflect His character in every aspect of our lives.
+      </p>
+    </div>
+
+    <div class="image-box animate-right">
+      <img src="image/sda7.jpg" alt="Motto Image">
+    </div>
+
+    <!-- AIM -->
+    <div class="image-box animate-left">
+      <img src="image/sda5.jpg" alt="Aim Image">
+    </div>
+
+    <div class="aim-box animate-right">
+      <h3 class="aim-title">Aim 🎯</h3>
+      <p>
+       “The Adventist message to all the world in this generation” is our mission.
+We seek to share God’s love, hope, and message of salvation.
+Our aim is to nurture young minds with strong moral and spiritual values.
+We guide students to live according to biblical principles.
+We encourage faith, responsibility, and service to humanity.
+Our goal is to prepare students to be a blessing to society and faithful servants of God..
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="facilities-section">
+  <h2>Facilities</h2>
+  <p class="facility-desc">
+    Our school provides modern infrastructure for holistic learning.
+  </p>
+
+  <div class="facility-scroll">
+
+    <!-- Biology -->
+    <div class="facility-photo"
+      onclick="openFacility(
+        'image/BIO LAB.jpeg',
+        'Biology Laboratory',
+        'A fully equipped lab with microscopes and specimens to explore living organisms.'
+      )">
+      <img src="image/BIO LAB.jpeg">
+      <div class="center-text">
+        <h2>Biology Lab</h2>
+        <p>Explore life sciences</p>
+      </div>
+    </div>
+
+    <!-- Physics -->
+    <div class="facility-photo"
+      onclick="openFacility(
+        'image/PHYSICS LAB.jpeg',
+        'Physics Laboratory',
+        'Hands-on experiments to understand physical concepts clearly.'
+      )">
+      <img src="image/PHYSICS LAB.jpeg">
+      <div class="center-text">
+        <h2>Physics Lab</h2>
+        <p>Learn by doing</p>
+      </div>
+    </div>
+
+    <!-- Chemistry -->
+    <div class="facility-photo"
+      onclick="openFacility(
+        'image/CHEM LAB.jpeg',
+        'Chemistry Laboratory',
+        'Modern lab for safe and effective chemical experiments.'
+      )">
+      <img src="image/CHEMISTRY LAB.jpeg">
+      <div class="center-text">
+        <h2>Chemistry Lab</h2>
+        <p>Experiment & discover</p>
+      </div>
+    </div>
+
+    <!-- Library -->
+    <div class="facility-photo"
+      onclick="openFacility(
+        'image/LIBRARY.jpeg',
+        'Library',
+        'A quiet and resourceful space with wide collection of books.'
+      )">
+      <img src="image/LIBRARY.jpeg">
+      <div class="center-text">
+        <h2>Library</h2>
+        <p>Read • Learn • Grow</p>
+      </div>
+    </div>
+
+    <!-- Computer Lab -->
+    <div class="facility-photo"
+      onclick="openFacility(
+        'image/COMPUTER LAB.jpeg',
+        'Computer Laboratory',
+        'Modern computer systems to develop digital skills.'
+      )">
+      <img src="image/COMPUTER LAB.jpeg">
+      <div class="center-text">
+        <h2>Computer Lab</h2>
+        <p>Digital learning</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <button class="scroll-btn right" onclick="scrollFacilities(1)">&#10095;</button>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="contact-header animate-up">
+    <h2>Contact Us</h2>
+    <p>Send us a message and we will get in touch with you shortly.</p>
+  </div>
+
+  <div class="contact-card animate-up">
+
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Your name" required>
+
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="your.email@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="Your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" placeholder="Tell us about your message..." required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+
+      <p class="success-msg" id="successMsg">
+        ✅ Message sent successfully! We will contact you soon.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <img src="image/logosda.png" alt="SDA Logo" class="footer-logo">
+      <h3>SDA School Coimbatore</h3>
+      <p>
+        Ram Nagar, Chellappa Street<br>
+        Katoor, Coimbatore – 641009
+      </p>
+
+      <p class="footer-contact">
+        📞 <a href="tel:04222231747">0422 223 1747</a><br>
+        ✉️ <a href="mailto:cbec_sdamhss@yahoo.co.in">cvec_sdamhss@yahoo.co.in</a>
+      </p>
+    </div>
+
+    <!-- CENTER -->
+    <div class="footer-center">
+      <h3>Google Map</h3>
+      <iframe
+        src="https://www.google.com/maps?q=SDA%20School%20Coimbatore&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-right">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#admission">Admission</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+    © Copyright SDA School Coimbatore |
+    Designed & Maintained by
+    <span>Fusionix Technologies</span>
+  </div>
+</footer>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
